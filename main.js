@@ -21,7 +21,7 @@ class GhibliWorld {
         this.renderLeaderboard();
         
         await this.createLayers();
-        // await this.loadCharacters();
+        await this.loadCharacters();
         
         this.animate();
         this.handleResize();
@@ -32,11 +32,7 @@ class GhibliWorld {
         this.scene.background = new THREE.Color(0xdceefb);
 
         // Orthographic camera for clean 2D layering
-        const aspect = window.innerWidth / window.innerHeight;
-        const d = 15;
-        this.camera = new THREE.OrthographicCamera(-d * aspect, d * aspect, d, -d, 1, 1000);
-        this.camera.position.set(0, 0, 50);
-        this.camera.lookAt(0, 0, 0);
+        this.updateCamera();
 
         this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         this.renderer.setSize(window.innerWidth, window.innerHeight);
@@ -397,14 +393,29 @@ class GhibliWorld {
         };
     }
 
+    updateCamera() {
+        const aspect = window.innerWidth / window.innerHeight;
+        // On portrait screens, we need a larger d to keep the tree vertically centered but fully visible
+        const d = aspect < 1 ? 22 / aspect : 15;
+        
+        if (!this.camera) {
+            this.camera = new THREE.OrthographicCamera(-15 * aspect, 15 * aspect, 15, -15, 1, 1000);
+            this.camera.position.set(0, 0, 50);
+            this.camera.lookAt(0, 0, 0);
+        }
+
+        const size = aspect < 1 ? 18 : 15; // Vertical scale factor
+        this.camera.left = -size * aspect;
+        this.camera.right = size * aspect;
+        this.camera.top = size;
+        this.camera.bottom = -size;
+        this.camera.updateProjectionMatrix();
+    }
+
     handleResize() {
         window.addEventListener('resize', () => {
-            const aspect = window.innerWidth / window.innerHeight;
-            const d = 15;
-            this.camera.left = -d * aspect;
-            this.camera.right = d * aspect;
-            this.camera.updateProjectionMatrix();
             this.renderer.setSize(window.innerWidth, window.innerHeight);
+            this.updateCamera();
         });
     }
 
