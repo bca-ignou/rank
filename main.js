@@ -21,7 +21,7 @@ class GhibliWorld {
         this.renderLeaderboard();
         
         await this.createLayers();
-        await this.loadCharacters();
+        // await this.loadCharacters();
         
         this.animate();
         this.handleResize();
@@ -169,7 +169,7 @@ class GhibliWorld {
         const bgMaterial = new THREE.MeshBasicMaterial({ map: bgTexture });
         const bgPlane = new THREE.Mesh(new THREE.PlaneGeometry(bgDim.width, bgDim.height), bgMaterial);
         bgPlane.position.set(0, 0, -10);
-        this.scene.add(bgPlane);
+        // this.scene.add(bgPlane);
 
         // LAYER 2: ANIMATED TREE (with White Keying Shader)
         const treeTexture = await loader.loadAsync('assets/tree_layer.png');
