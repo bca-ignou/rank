@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tree of Excellence | Ghibli Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for smooth UI and wind animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div id="canvas-container"></div>
+
+        <div class="overlay">
+            <header class="fade-in">
+                <div class="logo">
+                    <span class="icon">🌿</span>
+                    <div class="logo-text">
+                        <h1>Tree of Excellence</h1>
+                        <span class="subtitle">IGNOU Academic Leaderboard</span>
+                    </div>
+                </div>
+                <div class="world-stats">
+                    <div class="stat-card">
+                        <span class="label">World Status</span>
+                        <span class="value">Breezy</span>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <div class="leaderboard-card glass">
+                    <div class="card-header">
+                        <h2>Top Climbers</h2>
+                        <div class="count-chip"><span id="total-students">0</span> Students</div>
+                    </div>
+                    <div class="rank-list" id="rank-items">
+                        <!-- Items injected by JS -->
+                    </div>
+                </div>
+            </main>
+
+            <footer class="fade-in">
+                <p>Inspired by the worlds of Studio Ghibli</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Importmap for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/examples/jsm/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+
+    <!-- Detailed View Modal -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-card glass">
+            <button class="close-btn">&times;</button>
+            <div class="modal-header">
+                <span class="modal-rank">#1</span>
+                <div class="modal-student-meta">
+                    <h2 id="modal-name">Student Name</h2>
+                    <span id="modal-prog">Programme</span>
+                </div>
+                <div class="modal-cgpa">
+                    <span class="label">CGPA</span>
+                    <span id="modal-score" class="value">0.0</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <h3>Academic Breakdown</h3>
+                <div class="table-container">
+                    <table id="details-table">
+                        <thead>
+                            <tr>
+                                <th>Course</th>
+                                <th>Marks</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="details-body">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

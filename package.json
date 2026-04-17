@@ -1,0 +1,13 @@
+{
+  "name": "ghibli-leaderboard",
+  "version": "1.0.0",
+  "description": "IGNOU Academic Leaderboard - Ghibli Edition",
+  "main": "main.js",
+  "scripts": {
+    "dev": "npx serve -l 3000",
+    "extract": "python3 extract_data.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
