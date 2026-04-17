@@ -146,30 +146,18 @@ class GhibliWorld {
         const loader = new THREE.TextureLoader();
         
         // Dynamic scaling to cover full screen (similar to CSS background-size: cover)
-        const getCoverScale = (textureAspect, viewAspect, viewHeight) => {
-            let width, height;
-            if (viewAspect > textureAspect) {
-                width = viewHeight * viewAspect;
-                height = width / textureAspect;
-            } else {
-                height = viewHeight;
-                width = height * textureAspect;
-            }
-            return { width: width * 1.1, height: height * 1.1 }; // Slight overscale for safety
-        };
-
-        const viewAspect = window.innerWidth / window.innerHeight;
-        const viewHeight = 30; // 2 * d (where d=15)
 
         // LAYER 1: STATIC BACKGROUND (Meadow/Cottage)
         const bgTexture = await loader.loadAsync('assets/meadow.png');
-        const bgAspect = bgTexture.image.width / bgTexture.image.height;
-        const bgDim = getCoverScale(bgAspect, viewAspect, viewHeight);
+        this.bgAspect = bgTexture.image.width / bgTexture.image.height;
         
         const bgMaterial = new THREE.MeshBasicMaterial({ map: bgTexture });
-        const bgPlane = new THREE.Mesh(new THREE.PlaneGeometry(bgDim.width, bgDim.height), bgMaterial);
-        bgPlane.position.set(0, 0, -10);
-        // this.scene.add(bgPlane);
+        this.bgPlane = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), bgMaterial);
+        this.bgPlane.position.set(0, 0, -10);
+        this.scene.add(this.bgPlane);
+        
+        // Initial scale
+        this.updateBackgroundScale();
 
         // LAYER 2: ANIMATED TREE (with White Keying Shader)
         const treeTexture = await loader.loadAsync('assets/tree_layer.png');
@@ -410,6 +398,27 @@ class GhibliWorld {
         this.camera.top = size;
         this.camera.bottom = -size;
         this.camera.updateProjectionMatrix();
+
+        this.updateBackgroundScale();
+    }
+
+    updateBackgroundScale() {
+        if (!this.bgPlane || !this.bgAspect) return;
+        
+        const aspect = window.innerWidth / window.innerHeight;
+        const viewHeight = this.camera.top * 2;
+        
+        let width, height;
+        if (aspect > this.bgAspect) {
+            width = viewHeight * aspect;
+            height = width / this.bgAspect;
+        } else {
+            height = viewHeight;
+            width = height * this.bgAspect;
+        }
+
+        // Stretch slightly to ensure no gaps
+        this.bgPlane.scale.set(width * 1.05, height * 1.05, 1);
     }
 
     handleResize() {
