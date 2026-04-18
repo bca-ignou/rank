@@ -163,6 +163,179 @@
         ]
     },
     {
+        "name": "UTKARSHNI MISHRA",
+        "enrollment": "2353512568",
+        "programme": "BCA",
+        "cgpa": 6.91,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "73.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "73.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "61.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "78.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "54.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "76.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "61.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "34.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "41.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "47.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "28.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "82.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "77.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "89.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "58.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "90.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "79.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "59.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "75.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "58.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "73.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "71.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "66.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "57.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "67.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "73.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "68.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "59.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "59.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "71.4",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "PRIYANSHU RAJ",
         "enrollment": "2350791520",
         "programme": "BCA",
@@ -326,6 +499,179 @@
             {
                 "course": "MCSL016",
                 "marks": "46.4",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "DIMPLE GULRAJANI",
+        "enrollment": "2352426341",
+        "programme": "BCA",
+        "cgpa": 6.71,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "59.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "53.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "66.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "52.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "60.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "82.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "40.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "45.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "56.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "59.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "78.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "63.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "54.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "43.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "91.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "74.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "67.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "68.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "19.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "64.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "72.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "64.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "78.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "69.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "58.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "54.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "61.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "64.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "61.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "58.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "21.0",
                 "status": "NOT COMPLETED"
             }
         ]
@@ -648,6 +994,179 @@
                 "course": "MCS024",
                 "marks": "40.6",
                 "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SIMRAN",
+        "enrollment": "2353647687",
+        "programme": "BCA",
+        "cgpa": 6.34,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "61.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "67.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "49.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "58.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "71.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "78.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "63.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "44.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "56.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "45.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "38.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "25.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "28.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "76.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "63.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "57.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "53.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "51.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "60.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "65.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "59.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "58.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "59.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "54.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "62.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "75.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "59.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "72.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "63.6",
+                "status": "COMPLETED"
             }
         ]
     },
@@ -1181,6 +1700,347 @@
         ]
     },
     {
+        "name": "SAUMYA GUPTA",
+        "enrollment": "2352428350",
+        "programme": "BCA",
+        "cgpa": 5.73,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "76.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "76.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "64.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "48.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "62.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "55.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "51.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "36.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "32.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "54.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "59.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "26.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "29.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "47.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "64.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "42.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "38.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "49.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "49.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "56.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "76.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "55.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "59.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "58.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "47.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "67.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "55.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "51.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "51.1",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "HARSHIT G RAO",
+        "enrollment": "2353176967",
+        "programme": "BCA",
+        "cgpa": 5.53,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "76.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "54.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "51.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "48.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "48.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "68.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "37.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "32.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "23.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "44.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "54.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "65.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "67.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "25.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "63.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "76.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "52.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "47.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "68.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "65.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "58.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "48.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "66.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "57.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "65.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "62.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "23.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "76.6",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "MOHD ZAKARIYYA",
         "enrollment": "2350033411",
         "programme": "BCA",
@@ -1680,6 +2540,573 @@
         ]
     },
     {
+        "name": "ALKA MISHRA",
+        "enrollment": "2352427672",
+        "programme": "BCA",
+        "cgpa": 5.3,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "64.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "65.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "47.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "55.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "53.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "61.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "61.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "40.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "51.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "61.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "43.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "45.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "17.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "24.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "64.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "32.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "18.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "49.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "53.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "61.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "55.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "58.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "49.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "61.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "59.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "57.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "52.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SACHIN KUMAR",
+        "enrollment": "2352627768",
+        "programme": "BCA",
+        "cgpa": 5.28,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "59.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "74.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "53.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "54.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "23.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "73.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "36.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "53.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "66.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "51.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "85.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "40.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "21.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "62.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "62.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "55.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "56.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "47.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "44.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "44.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "54.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "57.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "47.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "63.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "62.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "62.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "55.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "55.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "RAHUL CHAUDHARY",
+        "enrollment": "2352426613",
+        "programme": "BCA",
+        "cgpa": 5.25,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "69.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "39.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "63.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "14.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "57.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "68.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "53.2",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "MOHD OWAIS ANSARI",
+        "enrollment": "2352893412",
+        "programme": "BCA",
+        "cgpa": 5.24,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "57.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "22.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "59.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "48.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "60.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "72.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "52.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "32.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "18.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "49.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "33.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "69.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "26.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "72.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "59.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "78.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "68.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "82.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "66.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "41.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "65.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "60.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "44.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "61.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "12.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "60.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "47.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "56.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "54.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "56.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "76.3",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "KRISHNA",
         "enrollment": "2252852739",
         "programme": "BCA",
@@ -1848,6 +3275,149 @@
         ]
     },
     {
+        "name": "ADITYA KUMAR",
+        "enrollment": "2353177238",
+        "programme": "BCA",
+        "cgpa": 5.19,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "57.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "48.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "40.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "23.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "78.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "56.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "54.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "66.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "27.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "53.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "69.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "41.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "47.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "56.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "44.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "64.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "60.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "40.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "47.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "62.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "47.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "38.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "51.0",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "KAUSHIKI SRIVASTAVA",
         "enrollment": "2350166456",
         "programme": "BCA",
@@ -1897,6 +3467,495 @@
                 "course": "MCS023",
                 "marks": "22.8",
                 "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "ARPITA TIWARI",
+        "enrollment": "2352045849",
+        "programme": "BCA",
+        "cgpa": 5.06,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "70.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "39.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "53.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "47.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "57.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "44.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "37.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "32.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "50.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "50.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "52.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "44.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "76.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "19.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "68.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "35.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "48.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "50.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "63.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "59.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "53.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "37.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "40.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "53.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "63.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "43.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "51.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "49.0",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "JASNAM SINGH",
+        "enrollment": "2354127632",
+        "programme": "BCA",
+        "cgpa": 4.99,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "66.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "81.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "19.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "20.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "67.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "64.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "48.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "44.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "30.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "50.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "51.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "59.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "65.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "67.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "27.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "25.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "6.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "53.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "64.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "63.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "56.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "15.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "48.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "66.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "27.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "52.6",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SAURAJ SHUKLA",
+        "enrollment": "2352384544",
+        "programme": "BCA",
+        "cgpa": 4.94,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "65.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "79.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "59.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "71.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "57.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "48.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "60.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "42.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "48.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "25.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "19.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "19.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "69.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "47.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "52.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "18.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "59.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "67.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "65.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "21.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "49.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "17.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "61.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "54.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "12.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "44.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "50.8",
+                "status": "COMPLETED"
             }
         ]
     },
@@ -2069,6 +4128,114 @@
             {
                 "course": "MCSL016",
                 "marks": "22.5",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "ARPITA SINGH CHAUHAN",
+        "enrollment": "2352427029",
+        "programme": "BCA",
+        "cgpa": 4.66,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "73.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "52.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "14.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "61.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "58.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "84.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "32.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "53.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "50.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "11.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "61.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "66.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "69.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "59.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "47.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "42.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "32.2",
                 "status": "NOT COMPLETED"
             }
         ]
@@ -2484,6 +4651,189 @@
                 "course": "MCSL016",
                 "marks": "19.8",
                 "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "ANUPAM KUMAR",
+        "enrollment": "2354220175",
+        "programme": "BCA",
+        "cgpa": 4.36,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "82.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "31.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "51.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "26.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "24.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "21.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "17.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "21.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "70.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "57.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "89.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "67.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "82.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "84.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "63.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "82.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "74.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL056",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL058",
+                "marks": "27.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "60.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "63.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "59.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "56.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "15.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "54.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "67.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "69.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "60.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "83.3",
+                "status": "COMPLETED"
             }
         ]
     },
@@ -3115,6 +5465,99 @@
         ]
     },
     {
+        "name": "DEEPANSHI",
+        "enrollment": "2352427883",
+        "programme": "BCA",
+        "cgpa": 3.89,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "40.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "46.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "50.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "47.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "43.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "42.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "44.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "53.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "54.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "37.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "35.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "49.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "29.4",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "AVNEESH PRATAP SINGH",
         "enrollment": "2300880451",
         "programme": "BCA",
@@ -3411,6 +5854,307 @@
         ]
     },
     {
+        "name": "ANKUSH SINGH",
+        "enrollment": "2354247875",
+        "programme": "BCA",
+        "cgpa": 3.65,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "75.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "26.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "53.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "43.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "62.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "51.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "21.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "32.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "23.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "19.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "25.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "20.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "7.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "18.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "51.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "45.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "63.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "24.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "69.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "73.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "65.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "51.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "16.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "ABHISHEK YADAV",
+        "enrollment": "2352426510",
+        "programme": "BCA",
+        "cgpa": 3.63,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "58.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "37.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "44.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "49.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "52.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "41.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "66.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "38.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "25.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "24.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "15.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "65.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "25.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "67.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "33.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "31.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "38.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "50.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "43.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "33.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "55.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "33.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "HARSH VERMA",
         "enrollment": "2350755610",
         "programme": "BCA",
@@ -3555,6 +6299,164 @@
                 "course": "MCSL016",
                 "marks": "74.9",
                 "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "DEEPANSHU PRAJAPATI",
+        "enrollment": "2353176000",
+        "programme": "BCA",
+        "cgpa": 3.48,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "59.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "43.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "28.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "49.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "49.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "62.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "47.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "30.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "30.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "54.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "51.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "35.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "25.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "47.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "48.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "53.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "48.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "24.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "31.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "51.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "43.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "46.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "20.4",
+                "status": "NOT COMPLETED"
             }
         ]
     },
@@ -3712,6 +6614,159 @@
             {
                 "course": "MCSL016",
                 "marks": "35.0",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "RANI KASHYAP",
+        "enrollment": "2352817475",
+        "programme": "BCA",
+        "cgpa": 3.21,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "49.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "26.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "33.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "49.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "50.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "34.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "19.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "41.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "36.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "63.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "20.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "22.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "18.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "nan",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "45.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "55.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "54.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "31.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "39.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "15.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "49.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "40.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "44.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "30.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "53.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "23.4",
                 "status": "NOT COMPLETED"
             }
         ]
@@ -3979,6 +7034,159 @@
                 "course": "MCSL016",
                 "marks": "15.4",
                 "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SHIVANKI YADAV",
+        "enrollment": "2352426589",
+        "programme": "BCA",
+        "cgpa": 3.0,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "62.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "5.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "47.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "55.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "55.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "49.3",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "20.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "34.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "35.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "25.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "27.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "16.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "18.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "15.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "34.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "22.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "38.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "23.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "48.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "27.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "64.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "32.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "23.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "38.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "60.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "19.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "26.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "49.6",
+                "status": "COMPLETED"
             }
         ]
     },
@@ -4309,6 +7517,174 @@
         ]
     },
     {
+        "name": "SHASHANK MAURYA",
+        "enrollment": "2352989540",
+        "programme": "BCA",
+        "cgpa": 2.39,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "68.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "27.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "27.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "49.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "35.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "49.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "18.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "40.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "49.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "37.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "35.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "24.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "21.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "52.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "38.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "51.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "4.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "20.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "8.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "20.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "49.8",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "36.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "25.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "19.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "23.4",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
         "name": "UTTAM DAS LODHI",
         "enrollment": "2352817177",
         "programme": "BCA",
@@ -4520,6 +7896,458 @@
             {
                 "course": "MCS024",
                 "marks": "2.8",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "MOHSIN MOIN",
+        "enrollment": "2352427902",
+        "programme": "BCA",
+        "cgpa": 2.14,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "57.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "26.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "40.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "22.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "25.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "45.7",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "23.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "58.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "20.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "28.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "19.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "17.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "9.1",
+                "status": "NOT COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SHOBHIT SHARMA",
+        "enrollment": "2353177182",
+        "programme": "BCA",
+        "cgpa": 2.04,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "51.1",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "31.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "33.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "26.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "21.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "20.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "39.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "58.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "53.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "57.2",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "34.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "48.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "36.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "35.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "11.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "29.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "30.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "54.6",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "TAUSEEF ALAM",
+        "enrollment": "2353061612",
+        "programme": "BCA",
+        "cgpa": 1.74,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "50.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "22.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "35.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS040",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "23.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS042",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "10.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "20.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "21.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS054",
+                "marks": "28.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "37.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "33.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "33.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "25.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL032",
+                "marks": "24.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL033",
+                "marks": "18.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL034",
+                "marks": "37.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL043",
+                "marks": "58.4",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL044",
+                "marks": "33.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL045",
+                "marks": "69.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "BCSL057",
+                "marks": "6.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "42.1",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "53.5",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "47.9",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "32.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "33.9",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "14.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS014",
+                "marks": "28.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "40.0",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "18.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS023",
+                "marks": "7.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS024",
+                "marks": "9.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCSL016",
+                "marks": "50.1",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "name": "SATYA PRAKASH SHARMA",
+        "enrollment": "2352426845",
+        "programme": "BCA",
+        "cgpa": 1.38,
+        "details": [
+            {
+                "course": "BCS011",
+                "marks": "37.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS012",
+                "marks": "31.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS031",
+                "marks": "11.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS041",
+                "marks": "28.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS051",
+                "marks": "3.5",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS052",
+                "marks": "6.3",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS053",
+                "marks": "42.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCS055",
+                "marks": "35.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL013",
+                "marks": "36.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL021",
+                "marks": "36.0",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "BCSL022",
+                "marks": "26.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO01",
+                "marks": "19.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "ECO02",
+                "marks": "28.4",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "FEG02",
+                "marks": "20.7",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS011",
+                "marks": "39.8",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS012",
+                "marks": "26.2",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS013",
+                "marks": "44.6",
+                "status": "NOT COMPLETED"
+            },
+            {
+                "course": "MCS015",
+                "marks": "52.6",
+                "status": "COMPLETED"
+            },
+            {
+                "course": "MCS021",
+                "marks": "1.4",
                 "status": "NOT COMPLETED"
             }
         ]
