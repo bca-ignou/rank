@@ -61,7 +61,7 @@ def extract_ignou_data(file_path):
         print(f"Error during extraction: {e}")
 
 if __name__ == "__main__":
-    target_excel = "/Users/prashant/Desktop/lets see/IGNOU_Results.xlsx"
+    target_excel = "IGNOU_Results.xlsx"
     if os.path.exists(target_excel):
         extract_ignou_data(target_excel)
     else:
